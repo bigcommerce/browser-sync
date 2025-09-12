@@ -18,6 +18,7 @@ before.json
 after.json
 bs-config.js
 /lodash.custom.min.js
+<<<<<<< HEAD
 /dist
 /cypress/videos
 /cypress/screenshots/*
@@ -29,3 +30,5 @@ node_modules/
 /test-results/
 /playwright-report/
 /playwright/.cache/
+=======
+>>>>>>> master
