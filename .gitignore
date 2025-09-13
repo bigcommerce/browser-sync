@@ -2,7 +2,6 @@ node_modules
 .idea
 npm-debug.log
 .sass-cache
-bower_components
 test/fixtures/files/*
 test/fixtures/js/*
 example.server.js
@@ -19,3 +18,17 @@ before.json
 after.json
 bs-config.js
 /lodash.custom.min.js
+<<<<<<< HEAD
+/dist
+/cypress/videos
+/cypress/screenshots/*
+client/dist/index.js
+client/dist/index.js.map
+client/dist/index.min.js
+client/dist/index.min.js.map
+node_modules/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+=======
+>>>>>>> master
